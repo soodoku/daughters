@@ -1,0 +1,36 @@
+# Generated from https://github.com/soodoku/soodoku.github.io/blob/main/research/catalog.json
+# Edit the catalog, not this file.
+cff-version: 1.2.0
+message: If you use these materials, please cite the paper.
+title: "Replication materials for: Revisiting a Natural Experiment: Do Legislators With Daughters Vote More Liberally on Women's Issues?"
+authors:
+  - given-names: "Don"
+    family-names: "Green"
+  - given-names: "Oliver"
+    family-names: "Hyman-Metzger"
+  - given-names: "Gaurav"
+    family-names: "Sood"
+  - given-names: "Michelle"
+    family-names: "Zee"
+repository-code: "https://github.com/soodoku/daughters"
+url: "https://gsood.com/research/revisiting-a-natural-experiment-do-legislators-with-daughters-vote-more-liberally-on-women-s-issues/"
+preferred-citation:
+  type: article
+  title: "Revisiting a Natural Experiment: Do Legislators With Daughters Vote More Liberally on Women's Issues?"
+  authors:
+    - given-names: "Don"
+      family-names: "Green"
+    - given-names: "Oliver"
+      family-names: "Hyman-Metzger"
+    - given-names: "Gaurav"
+      family-names: "Sood"
+    - given-names: "Michelle"
+      family-names: "Zee"
+  journal: "Journal of Political Economy Microeconomics"
+  volume: "1"
+  issue: "3"
+  start: "506"
+  end: "516"
+  year: 2023
+  doi: "10.1086/724744"
+  url: "https://doi.org/10.1086/724744"

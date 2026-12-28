@@ -1,8 +1,10 @@
 ### Replication Materials For "Revisiting a Natural Experiment: Do Legislators With Daughters Vote More Liberally on Women's Issues?"
 
-The historical manuscript abstract:
+### Historical README abstract
 
 An intriguing natural experiment arises from the fact that legislators are randomly assigned some combination of sons or daughters. The pioneering work of Washington (2008) shows that legislators with daughters cast more liberal roll call votes on women's issues. Costa et al. (2019) find that this pattern subsides in more recent congresses and speculate that increasing party polarization might diminish the ``daughters effect.'' The present paper delves more deeply into patterns of change over time by looking at eight congresses prior to the four studied by Washington (2008) as well as eight subsequent congresses, including three not included in Costa et al. (2019). Contrary to the party polarization hypothesis, we find no daughters effect leading up to the period that Washington studied and no effect thereafter. The cohort of members whom Washington studied exhibit consistently positive effects over time, while other legislators exhibit non-positive effects.The daughters effect appears to be a statistical aberration.
+
+**Correction to the abstract and the discussion of Figure 1.** The estimates for legislators outside Washington's cohort were negative in 14 of 16 Congresses. The exceptions were the 112th (+2.58 AAUW points per daughter) and 113th (+2.14). Both estimates are consistent with zero. The Washington cohort's estimates were positive in all 20 Congresses. See the [annual estimates](tabs/annual_daughters.csv) and [replication notes](CHANGES.md).
 
 ### Manuscript
 

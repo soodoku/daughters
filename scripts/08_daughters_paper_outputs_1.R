@@ -30,8 +30,6 @@ d <- read_csv("data/final_data_2022_01_05.csv") |>
 ## All MCs/Table 1
 ## AAUW All (including cosponsorships), Ngirls
 
-congress <- as.character(c(97:116))
-
 fitted_ngirls_all <- d |>
   nest(.by = c(congress)) |>
   rowwise() |>
@@ -48,7 +46,7 @@ fitted_ngirls_all <- d |>
 
 stargazer(
   fitted_ngirls_all$aauw_model,
-  column.labels = congress,
+  column.labels = as.character(fitted_ngirls_all$congress),
   covariate.labels = "N. Daughters",
   dep.var.labels = "AAUW",
   omit = c("n_children", "female", "Constant"),
@@ -78,7 +76,7 @@ fitted_ngirls_all_party <- d |>
 
 stargazer(
   fitted_ngirls_all_party$aauw_model,
-  column.labels = congress,
+  column.labels = as.character(fitted_ngirls_all_party$congress),
   covariate.labels = "N. Daughters",
   dep.var.labels = "AAUW",
   omit = c("n_children", "female", "Constant"),
